@@ -1,7 +1,6 @@
 
 # Acquisition
 1. Personal referrals
-2. Freelancig sites like Upwork or Fiverr 
 
 # Onboarding
 1. AndCo for contracts

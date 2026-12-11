@@ -67,27 +67,7 @@ Take classes if you're in school; in particular, I would mostly recommend founda
 Take classes online if you're not in school; I especially recommend Udacity (for basic knowledge) and Coursera courses which offer the full course for free.
 That being said, my top recommendation is a class offered on edX: [The Computing Technology Inside Your Smartphone](https://www.edx.org/course/computing-technology-inside-smartphone-cornellx-engri1210x-0)
 
-## Sounds like a lot, did you really do all that?
-
-Yes, I took multiple courses in everything listed in the table above. My stack is a little different since I like engineering in general, robotics in particular.
-
-Level | Theory | Systems | Application | Growth
---- | ---
-Basics | Formal Sciences | Natural Sciences | Technology & Engineering | Arts & Humanities 
-Foundations | Mathematics | Physics & Mechanical Engineering | Electrical Engineering & Computer Science | Social Sciences 
-Execution | Statistics & AI | Robotics | Software | Management
-
-Since I hold an associate's degree in liberal arts and a bachelor's in mathematics and computer science, I'm deeply experienced in theory and a lot of basics.
-Since I am a full-stack engineer/contractor, I'm forced to jump in the deep end of execution; rather, I'm willing to do anything fun if it pays well enough.
-
-Thus, I currently spend a lot of time learning about the theory and foundations of things in the systems and application columns.
-For me, that means quantum gravity, network theory, control theory, computer vision, and computer architecture.
-
-Primarily, I do robotics for a startup, research AI and data analysis as a social individual, and freelance as a well-rounded webdev/sysadmin/webmaster.
-I'd like to supplement that by freelacing native mobile apps, DevOps, security, and especially embedded systems development.
-
-Be good at what you do, and learn the things you wish you knew.
-
 ## Takeaways
 
 Learn the basics, foundations, and execution of your field's theory, systems, and applications. Recurse? Recurse. Recurse!
+
